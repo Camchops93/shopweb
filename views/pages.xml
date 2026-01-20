@@ -1,0 +1,137 @@
+﻿<odoo>
+    <template id="homepage" name="Theshop Homepage" page="True">
+        <t t-call="website.layout">
+            <div id="wrap" class="oe_structure theshop-home">
+                <section class="hero">
+                    <div class="container hero__grid">
+                        <div class="hero__content">
+                            <div class="pill">OPERATIONS LIVE</div>
+                            <h1>Shop Community Hub</h1>
+                            <p class="lead">A dark, focused workspace for bookings, crew, and real-time collaboration.</p>
+                            <div class="hero__actions">
+                                <a class="btn btn-primary" href="/shop">Start Building</a>
+                                <a class="btn btn-ghost" href="/about">Explore Hub</a>
+                            </div>
+                            <div class="hero__stats">
+                                <div class="stat">
+                                    <span class="stat__value">140+</span>
+                                    <span class="stat__label">Active Crew</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__value">24/7</span>
+                                    <span class="stat__label">Open Access</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat__value">32</span>
+                                    <span class="stat__label">Weekly Sessions</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero__panel">
+                            <div class="panel-card">
+                                <div class="panel-card__header">
+                                    <span class="panel-title">Next Reservation</span>
+                                    <span class="badge">In 2 Hours</span>
+                                </div>
+                                <div class="panel-card__body">
+                                    <div class="panel-date">
+                                        <span class="panel-date__month">Oct</span>
+                                        <span class="panel-date__day">24</span>
+                                    </div>
+                                    <div>
+                                        <h4>Alex Rivera</h4>
+                                        <p class="muted">10:30 - 12:00</p>
+                                    </div>
+                                </div>
+                                <div class="panel-note">"Finalizing suspension geometry"</div>
+                                <div class="panel-actions">
+                                    <button class="btn btn-ghost" type="button">Edit</button>
+                                    <button class="btn btn-danger" type="button">Cancel</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <div class="container">
+                        <div class="section-title">
+                            <div>
+                                <span class="kicker">Core Modules</span>
+                                <h2>Everything your crew needs</h2>
+                            </div>
+                            <a class="text-link" href="/shop">View all</a>
+                        </div>
+                        <div class="grid grid-3">
+                            <article class="hub-card">
+                                <span class="material-symbols-rounded">calendar_month</span>
+                                <h3>Bookings</h3>
+                                <p>Reserve lifts, bays, and tools with real-time availability.</p>
+                                <a class="text-link" href="/shop">Open bookings</a>
+                            </article>
+                            <article class="hub-card">
+                                <span class="material-symbols-rounded">groups</span>
+                                <h3>Crew Directory</h3>
+                                <p>Find members by skill, role, and specialties.</p>
+                                <a class="text-link" href="/about">Meet the crew</a>
+                            </article>
+                            <article class="hub-card">
+                                <span class="material-symbols-rounded">forum</span>
+                                <h3>Live Chat</h3>
+                                <p>Organize channels and keep the build moving.</p>
+                                <a class="text-link" href="/contactus">Start a thread</a>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section surface">
+                    <div class="container split">
+                        <div>
+                            <span class="kicker">Member Station</span>
+                            <h2>Designed for precision and flow</h2>
+                            <p class="muted">Glassy surfaces, bold typography, and sharp contrasts mirror the experience from the design reference.</p>
+                            <div class="list">
+                                <div class="list-item">
+                                    <span class="material-symbols-rounded">check_circle</span>
+                                    Unified crew profiles
+                                </div>
+                                <div class="list-item">
+                                    <span class="material-symbols-rounded">check_circle</span>
+                                    Fast scheduling
+                                </div>
+                                <div class="list-item">
+                                    <span class="material-symbols-rounded">check_circle</span>
+                                    Insightful activity logs
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-stack">
+                            <div class="stack-card">
+                                <div class="stack-card__title">Operational Logs</div>
+                                <p class="muted">Track sessions, bookings, and parts movement in one timeline.</p>
+                            </div>
+                            <div class="stack-card stack-card--accent">
+                                <div class="stack-card__title">Crew Status</div>
+                                <p class="muted">Monitor availability and assign tasks faster.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <div class="container">
+                        <div class="cta">
+                            <div>
+                                <span class="kicker">Request Access</span>
+                                <h2>Ready to activate your shop?</h2>
+                                <p class="muted">Bring the same experience you saw on the demo into your Odoo website.</p>
+                            </div>
+                            <a class="btn btn-primary" href="/shop">Initialize Booking</a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+</odoo>

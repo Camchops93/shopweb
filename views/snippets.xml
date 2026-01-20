@@ -1,0 +1,42 @@
+﻿<odoo>
+    <template id="s_theshop_hero" name="Theshop Hero" inherit_id="website.snippets">
+        <xpath expr="//div[@id='snippet_structure']" position="inside">
+            <t t-snippet="theme_theshop.s_theshop_hero_template"/>
+        </xpath>
+    </template>
+
+    <template id="s_theshop_hero_template" name="Theshop Hero Template">
+        <section class="hero oe_structure">
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <div class="pill">OPERATIONS LIVE</div>
+                    <h1>Shop Community Hub</h1>
+                    <p class="lead">A dark, focused workspace for bookings, crew, and real-time collaboration.</p>
+                    <div class="hero__actions">
+                        <a class="btn btn-primary" href="/shop">Start Building</a>
+                        <a class="btn btn-ghost" href="/about">Explore Hub</a>
+                    </div>
+                </div>
+                <div class="hero__panel">
+                    <div class="panel-card">
+                        <div class="panel-card__header">
+                            <span class="panel-title">Next Reservation</span>
+                            <span class="badge">In 2 Hours</span>
+                        </div>
+                        <div class="panel-card__body">
+                            <div class="panel-date">
+                                <span class="panel-date__month">Oct</span>
+                                <span class="panel-date__day">24</span>
+                            </div>
+                            <div>
+                                <h4>Alex Rivera</h4>
+                                <p class="muted">10:30 - 12:00</p>
+                            </div>
+                        </div>
+                        <div class="panel-note">"Finalizing suspension geometry"</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>
