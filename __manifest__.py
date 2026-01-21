@@ -1,8 +1,8 @@
 ﻿{
     "name": "Theshop Hub Theme",
-    "version": "18.0.1.0.0",
-    "summary": "Dark community hub theme for Odoo 18 website",
-    "category": "Theme/Creative",
+    "version": "19.0.1.0.0",
+    "summary": "Dark community hub theme for Odoo 19 website",
+    "category": "Website/Theme",
     "author": "Your Company",
     "depends": ["website"],
     "data": [
@@ -17,6 +17,6 @@
         ]
     },
     "license": "LGPL-3",
-    "application": false,
+    "application": true,
     "installable": true
 }

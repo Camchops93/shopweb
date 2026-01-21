@@ -1,5 +1,3 @@
-﻿odoo.define("theme_theshop.frontend", function (require) {
-    "use strict";
+﻿/** @odoo-module **/
 
-    // Placeholder for future interactions (sticky header tweaks, animations).
-});
+// Placeholder for future interactions (sticky header tweaks, animations).
